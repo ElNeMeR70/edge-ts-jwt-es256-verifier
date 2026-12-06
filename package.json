@@ -1,0 +1,9 @@
+{
+  "name": "@elnemer/edge-ts-jwt-es256-verifier",
+  "version": "1.0.0",
+  "description": "Zero-dependency Base64URL JWT parser with alg:none rejection and clock-skew tolerance.",
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": { "test": "node --test" },
+  "license": "MIT"
+}
